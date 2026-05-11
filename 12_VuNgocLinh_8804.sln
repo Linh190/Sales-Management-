@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "12_VuNgocLinh_8804", "12_VuNgocLinh_8804\12_VuNgocLinh_8804.csproj", "{C3950FD5-16ED-44E1-A1A2-8E5DF5618235}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{7B0B7EB0-3C53-4E94-9B94-3B481E7ECED4}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Cơ sở dữ liệu", "Cơ sở dữ liệu", "{83C8B6C2-16A6-4A9B-9890-26B8E8B3E6E4}"
+	ProjectSection(SolutionItems) = preProject
+		..\Cơ sở dữ liệu\QLBhDienMayXan.sql = ..\Cơ sở dữ liệu\QLBhDienMayXan.sql
+		..\Cơ sở dữ liệu\QLBhDienMayXanh.mdf = ..\Cơ sở dữ liệu\QLBhDienMayXanh.mdf
+		..\Cơ sở dữ liệu\QLBhDienMayXanh.sql = ..\Cơ sở dữ liệu\QLBhDienMayXanh.sql
+		..\Cơ sở dữ liệu\QLBhDienMayXanh_log.ldf = ..\Cơ sở dữ liệu\QLBhDienMayXanh_log.ldf
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C3950FD5-16ED-44E1-A1A2-8E5DF5618235}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3950FD5-16ED-44E1-A1A2-8E5DF5618235}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3950FD5-16ED-44E1-A1A2-8E5DF5618235}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3950FD5-16ED-44E1-A1A2-8E5DF5618235}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {95C68009-4230-42B3-B8FE-D1716F9CB9AE}
+	EndGlobalSection
+EndGlobal
